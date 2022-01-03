@@ -8,5 +8,5 @@ public DbSet<TodoItem> TodoItems { get; set; } = null!;
 - [http-repl](https://docs.microsoft.com/ja-jp/aspnet/core/web-api/http-repl/?view=aspnetcore-6.0&tabs=windows)
 - [パッケージマネージャーのプロンプトからは使えない](https://stackoverflow.com/questions/63502228/httprepl-cannot-start-the-repl-when-output-is-being-redirected)
 
-* データベース
+# データベース
 - [Razor ページのチュートリアル シリーズのパート 4。](https://docs.microsoft.com/ja-jp/aspnet/core/tutorials/razor-pages/sql?view=aspnetcore-6.0&tabs=visual-studio)
