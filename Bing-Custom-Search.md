@@ -3,6 +3,9 @@
 - [bing-custom-search](https://www.microsoft.com/en-us/bing/apis/bing-custom-search-api)
 - ↑このCustom Configuration IDを使う。
 
+# bing-custom-searchポータル
+[itadakimasu](https://www.customsearch.ai/application/b51fb16d-8821-4af3-86fc-ce729d9f6c95/prod/endpoint)
+
 # Azureポータル
 - Bing Custom Search概要のお試し下さい。サンプルコードが一番役にたった。距離が近くて正解が書いてある。
 
