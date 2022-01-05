@@ -3,6 +3,10 @@
 - [bing-custom-search](https://www.microsoft.com/en-us/bing/apis/bing-custom-search-api)
 - ↑このCustom Configuration IDを使う。
 
+# Azureポータル
+- Bing Custom Search概要のお試し下さい。サンプルコードが一番役にたった。距離が近くて正解が書いてある。
+
 # これはもう使えない？
 - [カスタム Image Search API v7 リファレンス](https://docs.microsoft.com/ja-jp/rest/api/cognitiveservices-bingsearch/bing-custom-images-api-v7-reference)
 - [Image Search API - v7](https://dev.cognitive.microsoft.com/docs/services/8336afba49a84475ba401758c0dbf749/operations/56b4433fcf5ff8098cef380c)
+
