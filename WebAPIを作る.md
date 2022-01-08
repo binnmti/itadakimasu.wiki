@@ -21,5 +21,7 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 
 # Key Vault
 - [ASP.NET Core アプリケーションで Azure Key Vault の使い方を改めて考えてみた](https://gooner.hateblo.jp/entry/2021/09/14/085641)
-- [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)- [チュートリアル:ASP.NET Core アプリで Key Vault 参照を使用する](https://docs.microsoft.com/ja-jp/azure/azure-app-configuration/use-key-vault-references-dotnet-core?tabs=core5x)
+- [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)- - [リソースにアクセスできる Azure AD アプリケーションとサービス プリンシパルをポータルで作成する](https://docs.microsoft.com/ja-jp/azure/active-directory/develop/howto-create-service-principal-portal)
+
+[チュートリアル:ASP.NET Core アプリで Key Vault 参照を使用する](https://docs.microsoft.com/ja-jp/azure/azure-app-configuration/use-key-vault-references-dotnet-core?tabs=core5x)
 - [Gist - ASP.NET Core 6.0](https://gist.github.com/davidfowl/0e0372c3c1d895c3ce195ba983b1e03d)
