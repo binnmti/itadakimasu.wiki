@@ -18,3 +18,8 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 ```
 # データベース
 - [モデルを作成する](https://docs.microsoft.com/ja-jp/ef/core/modeling/)
+
+# Key Vault
+- [チュートリアル:ASP.NET Core アプリで Key Vault 参照を使用する](https://docs.microsoft.com/ja-jp/azure/azure-app-configuration/use-key-vault-references-dotnet-core?tabs=core5x)
+- [Gist - ASP.NET Core 6.0](https://gist.github.com/davidfowl/0e0372c3c1d895c3ce195ba983b1e03d)
+- [ASP.NET Core アプリケーションで Azure Key Vault の使い方を改めて考えてみた](https://gooner.hateblo.jp/entry/2021/09/14/085641)
