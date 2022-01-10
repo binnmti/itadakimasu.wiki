@@ -18,6 +18,8 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 ```
 # データベース
 - [モデルを作成する](https://docs.microsoft.com/ja-jp/ef/core/modeling/)
+- [チュートリアル: ASP.NET MVC アプリで EF の移行を使用して Azure にデプロイする](https://docs.microsoft.com/ja-jp/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application)
+- ↑Code First Migrations
 
 # Key Vault
 - [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)
