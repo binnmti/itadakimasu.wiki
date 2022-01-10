@@ -9,11 +9,13 @@ https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.cognitiveservices.vi
 > Optimization
 > Custom Vision サービスは、画像間の主な違いをすばやく認識するために最適化されているため、少量のデータを含むモデルでプロトタイプの作成を始めることができます。 ラベルあたり 50 個の画像が、通常は適切な出発点です。 しかし、このサービスは、画像の微妙な違いの検出 (たとえば、品質保証のシナリオにおける小さな割れやへこみの検出) には最適ではありません。
 
+
 [制限とクォータ](https://docs.microsoft.com/ja-jp/azure/cognitive-services/custom-vision-service/limits-and-quotas)
 要素	F0 (free)	S0 (standard)
 プロジェクト	2	100
 プロジェクトあたりのトレーニング画像	5,000	100,000
 
+ということで1タグで50個にして、S0 (standard)を使っても**2000個**までしか登録は出来ない。
 
 # customvisionさわってみる。
 + [公式](https://www.customvision.ai/)
