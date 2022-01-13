@@ -17,7 +17,7 @@ https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.cognitiveservices.vi
 |  タグ/プロジェクト  |  50  |  500  |
 |  プロジェクトあたりのトレーニング画像  |  5,000  |  100,000  |
 
-ということで1タグで100個、S0 (standard)を使っても500タグまでまでしか登録は出来ない。50000枚ぐらい。
+ということで1タグで100個、S0 (standard)を使っても500タグまでまでしか登録は出来ない。500タグで200枚で100000枚が限界。
 
 # customvisionさわってみる。
 + [公式](https://www.customvision.ai/)
