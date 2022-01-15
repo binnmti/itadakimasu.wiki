@@ -1,6 +1,11 @@
 # bing-custom-searchポータル
 [itadakimasu](https://www.customsearch.ai/application/b51fb16d-8821-4af3-86fc-ce729d9f6c95/prod/endpoint)
 
+# 持ち方
+直接Custom Visionに上げてしまうか、Blobに保存するか、ローカルに保存するか。全部が使えるわけではなく選別が必要。これは見ながら奴必要がある。Custom Visionでやってもいいけれど、枚数制限がばらつく。それを考えると一旦ローカル保存もなしではない？Blobを一覧で見る良いツールがないのも原因。つくってまうか？
+
+
+
 # 使い方
 - AzureポータルのBing Custom Search「概要」の「お試し下さい」。これのサンプルコードが一番役にたった。
 - [クイック スタート: 初めての Bing Custom Search インスタンスを作成する](https://docs.microsoft.com/ja-jp/azure/cognitive-services/bing-custom-search/quick-start)
