@@ -1,6 +1,10 @@
 # ポータル
 - [myページ](https://www.customvision.ai/projects/0838776c-da69-469f-8f33-8829ef5b7001#/manage)
 
+#背景
+- [交差検証](https://ja.wikipedia.org/wiki/%E4%BA%A4%E5%B7%AE%E6%A4%9C%E8%A8%BC)
+- [交差検証（クロスバリデーション）とは？合わせてグリッドサーチに関しても学ぼう！](https://aiacademy.jp/media/?p=263)
+
 # 制限があるぽい
 This API accepts a batch of files, and optionally tags, to create images. There is a limit of 64 images and 20 tags.
 https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.cognitiveservices.vision.customvision.training.customvisiontrainingclientextensions.createimagesfromurls?view=azure-dotnet
