@@ -9,6 +9,8 @@ public DbSet<TodoItem> TodoItems { get; set; } = null!;
 - [パッケージマネージャーのプロンプトからは使えない](https://stackoverflow.com/questions/63502228/httprepl-cannot-start-the-repl-when-output-is-being-redirected)
 
 # 接続文字列
+- [接続文字列](https://docs.microsoft.com/ja-jp/ef/core/miscellaneous/connection-strings)
+
 - [Razor ページのチュートリアル シリーズのパート 4。](https://docs.microsoft.com/ja-jp/aspnet/core/tutorials/razor-pages/sql?view=aspnetcore-6.0&tabs=visual-studio)
 ```json
 "ItadakimasuContext": "Server=(localdb)\\mssqllocaldb;Database=RazorPagesMovieContext-bc;Trusted_Connection=True;MultipleActiveResultSets=true"
