@@ -9,12 +9,15 @@ public DbSet<TodoItem> TodoItems { get; set; } = null!;
 - [パッケージマネージャーのプロンプトからは使えない](https://stackoverflow.com/questions/63502228/httprepl-cannot-start-the-repl-when-output-is-being-redirected)
 
 # 接続文字列
+[チュートリアル: パート 5 - Contoso University のサンプルに移行を適用する](https://docs.microsoft.com/ja-jp/aspnet/core/data/ef-mvc/migrations?view=aspnetcore-6.0)
 .net Core
 ```
-enable-migrations
-add-migration InitialCreate
+データベースを削除します。
+dotnet tool install --global dotnet-ef
+dotnet ef database drop
 
-update-database
+dotnet ef migrations add InitialCreate
+dotnet ef database update
 ```
 
 .net
