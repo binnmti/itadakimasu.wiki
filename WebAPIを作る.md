@@ -42,6 +42,19 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 - [チュートリアル: ASP.NET MVC アプリで EF の移行を使用して Azure にデプロイする](https://docs.microsoft.com/ja-jp/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application)
 - ↑Code First Migrations
 
+# Post
+[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
+](https://stackoverflow.com/questions/36625881/how-do-i-pass-an-object-to-httpclient-postasync-and-serialize-as-a-json-body)
+```cs
+var myObject = new
+{
+    foo = "Hello",
+    bar = "World",
+};
+JsonContent content = JsonContent.Create(myObject);
+HttpResponseMessage response = await _httpClient.PostAsync("https://...", content);
+```
+
 # Key Vault
 - [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)
 - [リソースにアクセスできる Azure AD アプリケーションとサービス プリンシパルをポータルで作成する](https://docs.microsoft.com/ja-jp/azure/active-directory/develop/howto-create-service-principal-portal)
