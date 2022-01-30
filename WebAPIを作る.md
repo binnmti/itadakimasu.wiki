@@ -43,17 +43,9 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 - ↑Code First Migrations
 
 # Post
-[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
+OK:[.NET クライアントから Web API を呼び出す (C#)](https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
+NG:[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
 ](https://stackoverflow.com/questions/36625881/how-do-i-pass-an-object-to-httpclient-postasync-and-serialize-as-a-json-body)
-```cs
-var myObject = new
-{
-    foo = "Hello",
-    bar = "World",
-};
-JsonContent content = JsonContent.Create(myObject);
-HttpResponseMessage response = await _httpClient.PostAsync("https://...", content);
-```
 
 # Key Vault
 - [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)
