@@ -42,6 +42,9 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 - [チュートリアル: ASP.NET MVC アプリで EF の移行を使用して Azure にデプロイする](https://docs.microsoft.com/ja-jp/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application)
 - ↑Code First Migrations
 
+#migrations 
+-[移行の概要](https://docs.microsoft.com/ja-jp/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli)
+
 # Post
 OK:[.NET クライアントから Web API を呼び出す (C#)](https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
 NG:[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
