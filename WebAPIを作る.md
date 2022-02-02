@@ -46,9 +46,16 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 -[移行の概要](https://docs.microsoft.com/ja-jp/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli)
 
 # Post
-OK:[.NET クライアントから Web API を呼び出す (C#)](https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
-NG:[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
+- OK:[.NET クライアントから Web API を呼び出す (C#)](https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
+- NG:[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
 ](https://stackoverflow.com/questions/36625881/how-do-i-pass-an-object-to-httpclient-postasync-and-serialize-as-a-json-body)
+
+# スクレイピング
+Referがいるかも。。
+
+# ASP.NET と HttpClient
+[ASP.NET と HttpClient (CORE)](http://surferonwww.info/BlogEngine/post/2020/11/08/use-of-httpclient-in-aspnet-application.aspx)
+
 
 # Key Vault
 - [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)
