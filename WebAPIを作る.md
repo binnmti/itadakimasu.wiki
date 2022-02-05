@@ -54,8 +54,6 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 - NG:[How do I pass an object to HttpClient.PostAsync and serialize as a JSON body?
 ](https://stackoverflow.com/questions/36625881/how-do-i-pass-an-object-to-httpclient-postasync-and-serialize-as-a-json-body)
 
-# スクレイピング
-Referがいるかも。。
 
 # ASP.NET と HttpClient
 [ASP.NET と HttpClient (CORE)](http://surferonwww.info/BlogEngine/post/2020/11/08/use-of-httpclient-in-aspnet-application.aspx)
