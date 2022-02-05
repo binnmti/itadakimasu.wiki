@@ -56,8 +56,13 @@ builder.Configuration.GetConnectionString("ItadakimasuContext")
 
 
 # ASP.NET と HttpClient
-[ASP.NET と HttpClient (CORE)](http://surferonwww.info/BlogEngine/post/2020/11/08/use-of-httpclient-in-aspnet-application.aspx)
+- [ASP.NET と HttpClient (CORE)](http://surferonwww.info/BlogEngine/post/2020/11/08/use-of-httpclient-in-aspnet-application.aspx)
 
+#ルーティング
+- [How can I disable some APIs of my ASP.NET application](https://www.fixes.pub/program/276529.html)
+- [ASP.NET Core 5 のルーティングの基本](https://blog.beachside.dev/entry/2020/12/23/144444)
+- [Swashbuckle と ASP.NET Core の概要](https://docs.microsoft.com/ja-jp/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-6.0&tabs=visual-studio)
+- [ASP.NET Core 5.0 APIのSwaggerを設定する](https://qiita.com/takanemu/items/9c7b9cb5b66dbd1181d8)
 
 # Key Vault
 - [ASP.NET Core の Azure Key Vault 構成プロバイダー](https://docs.microsoft.com/ja-jp/aspnet/core/security/key-vault-configuration?view=aspnetcore-6.0)
