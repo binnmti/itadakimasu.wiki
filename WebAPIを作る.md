@@ -8,8 +8,12 @@ public DbSet<TodoItem> TodoItems { get; set; } = null!;
 - [http-repl](https://docs.microsoft.com/ja-jp/aspnet/core/web-api/http-repl/?view=aspnetcore-6.0&tabs=windows)
 - [パッケージマネージャーのプロンプトからは使えない](https://stackoverflow.com/questions/63502228/httprepl-cannot-start-the-repl-when-output-is-being-redirected)
 
-# 接続文字列
-[チュートリアル: パート 5 - Contoso University のサンプルに移行を適用する](https://docs.microsoft.com/ja-jp/aspnet/core/data/ef-mvc/migrations?view=aspnetcore-6.0)
+# Entitiy Framework
+- [チュートリアル: パート 5 - Contoso University のサンプルに移行を適用する](https://docs.microsoft.com/ja-jp/aspnet/core/data/ef-mvc/migrations?view=aspnetcore-6.0)
+
+- [【ASP.NET core 　RazorPageサンプル作成】EFの移行機能を使いDB作成しようとしたらエラー](https://qiita.com/gori1747/items/71d1a6024565ae506593)
+    - これが結構ある。
+ 
 .net Core
 ```
 データベースを削除します。
