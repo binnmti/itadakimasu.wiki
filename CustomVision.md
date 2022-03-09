@@ -5,6 +5,10 @@
 - [交差検証](https://ja.wikipedia.org/wiki/%E4%BA%A4%E5%B7%AE%E6%A4%9C%E8%A8%BC)
 - [交差検証（クロスバリデーション）とは？合わせてグリッドサーチに関しても学ぼう！](https://aiacademy.jp/media/?p=263)
 
+# テスト認証エラー
+- [Azure Custom VisionでトレーニングしたモデルをAPIで使いたい](https://qiita.com/glacefulladle/items/b91a70da1b140fd264d2)
+- [Getting "Operation returned an invalid status code 'Unauthorized'" when creating a custom vision project for which I have a valid training key ](https://github.com/microsoft/Cognitive-CustomVision-Windows/issues/16)
+
 #
 まずは50枚を足してみる。そのために50枚の選別が必要。これをどこでやるか？デスクトップ上がやりやすい？エクスプローラーは遅い。ちらつく。
 
