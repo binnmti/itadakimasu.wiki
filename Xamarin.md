@@ -1,3 +1,6 @@
+# 記事
+- [Xamarin.Froms プロジェクトを .NET6 へアップグレードする](https://zenn.dev/proudust/articles/2021-12-12-xamarin-upgrade-to-dotnet6)
+
 # 動作
 - 既存プロジェクトに新規のXamarinプロジェクト登録してもエミュレータが起動しなかった。理由不明
 - 完全新規で作ったら起動はした
