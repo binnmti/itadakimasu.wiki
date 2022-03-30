@@ -1,3 +1,15 @@
+# Xamarinのサンプルがタブだったのでまずタブを作る。
+- このテンプレートはテキスト切り替えであってタブ切り替えではない。
+- タブの切り替え方。Android版
+  - [[Java]Androidアプリでタブレイアウトを作る方法を順を追って解説](https://style.potepan.com/articles/34794.html)
+  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter `とある。
+- Xamarinには`FragmentStateAdapter `はなく、`FragmentPagerAdapter`しかない。
+  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter `とある。
+  - [ViewPager とフラグメント](https://docs.microsoft.com/ja-jp/xamarin/android/user-interface/controls/view-pager/viewpager-and-fragments)
+  - `Android.Support.V4.App.Fragment`となっている。
+- XamarinはFragmentは旧型式と怒られる。
+  - 多分.net standardだから？
+
 # 記事
 - [画像ライブラリから写真を選択する](https://docs.microsoft.com/ja-jp/xamarin/xamarin-forms/app-fundamentals/dependency-service/photo-picker)
 - [Xamarin.Froms プロジェクトを .NET6 へアップグレードする](https://zenn.dev/proudust/articles/2021-12-12-xamarin-upgrade-to-dotnet6)
