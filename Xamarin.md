@@ -2,13 +2,17 @@
 - このテンプレートはテキスト切り替えであってタブ切り替えではない。
 - タブの切り替え方。Android版
   - [[Java]Androidアプリでタブレイアウトを作る方法を順を追って解説](https://style.potepan.com/articles/34794.html)
-  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter `とある。
-- Xamarinには`FragmentStateAdapter `はなく、`FragmentPagerAdapter`しかない。
-  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter `とある。
+  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter`とある。
+- Xamarinには`FragmentStateAdapter`はなく、`FragmentPagerAdapter`しかない。
+  - `FragmentPagerAdapter`は古いやり方で、今は `FragmentStateAdapter`とある。
   - [ViewPager とフラグメント](https://docs.microsoft.com/ja-jp/xamarin/android/user-interface/controls/view-pager/viewpager-and-fragments)
   - `Android.Support.V4.App.Fragment`となっている。
 - XamarinはFragmentは旧型式と怒られる。
   - 多分.net standardだから？
+- [Xamarin.Android で Tabbed Layouts を使うには ~ その1](https://blog.ytabuchi.dev/entry/2017/10/29/170000)
+  - ActionBar.Tab クラスは API 21 から非推奨になっていますので、ご注意ください。代替は TabLayout クラスです。（後日執筆予定）
+- [Preventing Tabs from TabLayout to show in front of the app's Toolbar in Xamarin](https://stackoverflow.com/questions/58013745/preventing-tabs-from-tablayout-to-show-in-front-of-the-apps-toolbar-in-xamarin)
+  - これかな。。。
 
 # 記事
 - [画像ライブラリから写真を選択する](https://docs.microsoft.com/ja-jp/xamarin/xamarin-forms/app-fundamentals/dependency-service/photo-picker)
