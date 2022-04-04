@@ -14,6 +14,9 @@
 - [Preventing Tabs from TabLayout to show in front of the app's Toolbar in Xamarin](https://stackoverflow.com/questions/58013745/preventing-tabs-from-tablayout-to-show-in-front-of-the-apps-toolbar-in-xamarin)
   - これかな。。。
 
+# UserSecrets
+[XFUserSecrets](https://github.com/ncarandini/XFUserSecrets)
+
 # 記事
 - [画像ライブラリから写真を選択する](https://docs.microsoft.com/ja-jp/xamarin/xamarin-forms/app-fundamentals/dependency-service/photo-picker)
 - [Xamarin.Froms プロジェクトを .NET6 へアップグレードする](https://zenn.dev/proudust/articles/2021-12-12-xamarin-upgrade-to-dotnet6)
