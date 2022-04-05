@@ -1,3 +1,6 @@
+# MVVM
+- [Capturing and updating an image source using MVVM in Xamarin](https://stackoverflow.com/questions/52836842/capturing-and-updating-an-image-source-using-mvvm-in-xamarin)
+
 # Xamarinのサンプルがタブだったのでまずタブを作る。
 - このテンプレートはテキスト切り替えであってタブ切り替えではない。
 - タブの切り替え方。Android版
