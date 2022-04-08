@@ -21,7 +21,7 @@
 [XFUserSecrets](https://github.com/ncarandini/XFUserSecrets)
 
 # ワイヤレスデバッグ
-[https://zenn.dev/ik11235/articles/android-wireless-debug](https://zenn.dev/ik11235/articles/android-wireless-debug)
+[Android 11で追加されたワイヤレスデバッグが便利だった](https://zenn.dev/ik11235/articles/android-wireless-debug)
 
 # 記事
 - [画像ライブラリから写真を選択する](https://docs.microsoft.com/ja-jp/xamarin/xamarin-forms/app-fundamentals/dependency-service/photo-picker)
