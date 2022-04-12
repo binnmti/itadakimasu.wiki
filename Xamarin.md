@@ -28,6 +28,9 @@
 - [Xamarin.Froms プロジェクトを .NET6 へアップグレードする](https://zenn.dev/proudust/articles/2021-12-12-xamarin-upgrade-to-dotnet6)
 - [.NET standard2.x時代のMVVMライブラリ](https://qiita.com/hqf00342/items/40a753edd8e37286f996)
 
+# HttpClientが使えない
+- [Android 9(Pie)でHTTP通信を有効にする](https://qiita.com/b_a_a_d_o/items/afa0d83bbffdb5d4f6be)
+
 # 問題点
 - XAMLをVSでUI画面を見る方法が分からない。。。
 - .NET6に上げるとビルドエラー。。
