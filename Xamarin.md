@@ -1,3 +1,6 @@
+# Posting IFormFile to webAPI from c#
+- [Posting IFormFile to webAPI from c#](https://stackoverflow.com/questions/69885759/posting-iformfile-to-webapi-from-c-sharp)
+
 # MVVM
 - [Capturing and updating an image source using MVVM in Xamarin](https://stackoverflow.com/questions/52836842/capturing-and-updating-an-image-source-using-mvvm-in-xamarin)
 
